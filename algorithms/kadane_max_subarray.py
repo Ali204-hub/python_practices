@@ -16,7 +16,7 @@ def max_subarray_sum(numbers: list[int]) -> int:
 
 
 def _test_max_subarray_sum() -> None:
-    assert max_subarray_sum([−2, 1, −3, 4, −1, 2, 1, −5, 4]) == 6
+    assert max_subarray_sum([-2, 1, -3, 4, -1, 2, 1, -5, 4]) == 6
     assert max_subarray_sum([1]) == 1
     assert max_subarray_sum([-5, -2, -8]) == -2
     assert max_subarray_sum([5, 4, -1, 7, 8]) == 23
